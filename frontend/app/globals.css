@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 36 100% 98%;
+  --foreground: 224 64% 18%;
+  --muted: 36 100% 95%;
+  --muted-foreground: 218 21% 36%;
+  --border: 34 32% 84%;
+  --primary: 138 85% 25%;
+  --primary-foreground: 0 0% 100%;
+  --accent: 26 100% 50%;
+  --accent-foreground: 0 0% 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    linear-gradient(180deg, rgba(255, 153, 51, 0.12), rgba(255, 255, 255, 0) 260px),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.field-track {
+  background:
+    radial-gradient(circle at 70% 28%, rgba(6, 3, 141, 0.36), transparent 18%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.64) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.54) 1px, transparent 1px),
+    linear-gradient(180deg, #ff9933 0%, #ff9933 31%, #ffffff 31%, #ffffff 37%, #138808 37%, #138808 100%);
+  background-size: 100% 100%, 52px 52px, 52px 52px, 100% 100%;
+}
+
+.chakra-ring {
+  background:
+    repeating-conic-gradient(from 0deg, #06038d 0deg 4deg, transparent 4deg 15deg),
+    radial-gradient(circle, transparent 0 42%, #06038d 43% 47%, transparent 48%);
+}
